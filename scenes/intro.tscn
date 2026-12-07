@@ -6,15 +6,12 @@
 [ext_resource type="Script" uid="uid://ytrnhp00coiq" path="res://player.gd" id="4_272cy"]
 [ext_resource type="Texture2D" uid="uid://b270nnge2cwyg" path="res://game assets/Cat Sprite Sheet.png" id="5_37iue"]
 [ext_resource type="Texture2D" uid="uid://tdjuph3m0n61" path="res://game assets/Terrain (16x16).png" id="6_n6p8m"]
+[ext_resource type="Script" uid="uid://dv6hvc61le8no" path="res://scenes/npc.gd" id="7_bu1yb"]
 [ext_resource type="Texture2D" uid="uid://djnp676j2l2vj" path="res://game assets/Sprite Sheet Cat - Aichan_owo.png" id="7_m3r7s"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0naf5"]
 atlas = ExtResource("5_37iue")
 region = Rect2(0, 256, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_bu1yb"]
-atlas = ExtResource("5_37iue")
-region = Rect2(32, 256, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t1qkj"]
 atlas = ExtResource("5_37iue")
@@ -91,9 +88,6 @@ animations = [{
 "texture": SubResource("AtlasTexture_0naf5")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_bu1yb")
-}, {
-"duration": 1.0,
 "texture": SubResource("AtlasTexture_t1qkj")
 }, {
 "duration": 1.0,
@@ -110,7 +104,7 @@ animations = [{
 }],
 "loop": true,
 "name": &"jumping",
-"speed": 8.5
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -160,7 +154,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e2u21"]
-size = Vector2(34.5, 30)
+size = Vector2(23, 31)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e2u21"]
 texture = ExtResource("6_n6p8m")
@@ -477,6 +471,34 @@ region = Rect2(99, 192, 33, 32)
 atlas = ExtResource("7_m3r7s")
 region = Rect2(132, 192, 33, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwriy"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(0, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5myo"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(33, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u05oh"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(66, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_epycs"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(99, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ge50m"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(132, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17bgi"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(165, 350, 33, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dryi7"]
+atlas = ExtResource("7_m3r7s")
+region = Rect2(198, 350, 33, 35)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_ey15c"]
 animations = [{
 "frames": [{
@@ -497,7 +519,33 @@ animations = [{
 }],
 "loop": true,
 "name": &"still",
-"speed": 5.0
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xwriy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5myo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u05oh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_epycs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ge50m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17bgi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dryi7")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 7.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p1837"]
@@ -584,15 +632,14 @@ region_rect = Rect2(0, 0, 1152, 324)
 script = ExtResource("4_272cy")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="player" unique_id=1308812155]
-position = Vector2(38, -42.000008)
+position = Vector2(38, -38.999996)
 scale = Vector2(2.2607424, 2.4999998)
 sprite_frames = SubResource("SpriteFrames_feppd")
 animation = &"jumping"
-frame = 6
-frame_progress = 0.17022559
+frame_progress = 0.19304891
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1867573675]
-position = Vector2(38, -16)
+position = Vector2(40.5, -15.5)
 shape = SubResource("RectangleShape2D_e2u21")
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=410551698]
@@ -607,14 +654,15 @@ tile_set = SubResource("TileSet_tda05")
 
 [node name="npc" type="CharacterBody2D" parent="." unique_id=1578664298]
 position = Vector2(1418, 29)
+script = ExtResource("7_bu1yb")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="npc" unique_id=340553916]
 texture_filter = 1
 position = Vector2(11.999977, -13)
 scale = Vector2(1.6893927, 1.7968749)
 sprite_frames = SubResource("SpriteFrames_ey15c")
-animation = &"still"
-frame_progress = 0.61525977
+animation = &"walk"
+frame_progress = 0.96069735
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc" unique_id=157036594]
 position = Vector2(13, -8)
