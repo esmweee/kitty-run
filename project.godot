@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Kitty Run"
-run/main_scene="uid://bksa3lxi7erg3"
+run/main_scene="uid://d4k1eio4ytkbk"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
