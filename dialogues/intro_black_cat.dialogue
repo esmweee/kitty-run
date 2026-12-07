@@ -1,0 +1,29 @@
+~ start
+
+if global.given_blackcat_item == false
+	Black Cat: [[Meow...|Hi...|Hello...]]... I've been waiting for you... 
+	- Who even are you... and why?
+		Black Cat: My identity is private... meow!
+		Black Cat: You are the chosen one... you have to help save this... uh, world from total destruction.
+		Black Cat: I just need one thing from you... my fish! 
+		Black Cat: I lost my precious fish... and to go through you have to find it for me.
+		Black Cat: Head back, you can probably find it there! Go on.
+	=> END
+	- I found it!
+		Black Cat: Really? Let me see... meow...
+		- Here you go.
+if global.given_blackcat_item == true
+	Black Cat: OH MY GOD... meow...
+	Black Cat: This is totally my fish... meow god...
+	Black Cat: Meowmeowmeow... I can't thank you enough.
+	set global.given_blackcat_item = true
+	=> END
+- I lied... I'm SO sorry...
+	=> END
+else: 
+	Black Cat: Thanks for your help! 
+	Black Cat: You can go through now, go save the world... meow...
+	=> END
+	
+=> END
+
