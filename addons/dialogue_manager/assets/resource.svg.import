@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3lr2uas6ax8v"
-path="res://.godot/imported/icon.svg-d932e0cb80155d3c2d922aaf36b17e86.ctex"
+uid="uid://c82jgt7nbtk7m"
+path="res://.godot/imported/resource.svg-c6e4a14848b9297c41a72f9fb208e7d0.ctex"
 metadata={
 "has_editor_variant": true,
 "vram_texture": false
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://addons/godot_dialogue_manager-4.2.0/addons/dialogue_manager/assets/icon.svg"
-dest_files=["res://.godot/imported/icon.svg-d932e0cb80155d3c2d922aaf36b17e86.ctex"]
+source_file="res://addons/dialogue_manager/assets/resource.svg"
+dest_files=["res://.godot/imported/resource.svg-c6e4a14848b9297c41a72f9fb208e7d0.ctex"]
 
 [params]
 
@@ -40,5 +40,5 @@ process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
 svg/scale=1.0
-editor/scale_with_editor_scale=true
+editor/scale_with_editor_scale=false
 editor/convert_colors_with_editor_theme=true

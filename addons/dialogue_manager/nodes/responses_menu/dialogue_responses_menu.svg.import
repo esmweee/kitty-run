@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bo1hdyjmnjdql"
-path="res://.godot/imported/dialogue_marker_3d.svg-83d68092f89c7cc92df110354a175790.ctex"
+uid="uid://drjfciwitjm83"
+path="res://.godot/imported/dialogue_responses_menu.svg-c2f1aeac68c19756dc5732e31dba2439.ctex"
 metadata={
 "has_editor_variant": true,
 "vram_texture": false
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://addons/godot_dialogue_manager-4.2.0/addons/dialogue_manager/nodes/marker/dialogue_marker_3d.svg"
-dest_files=["res://.godot/imported/dialogue_marker_3d.svg-83d68092f89c7cc92df110354a175790.ctex"]
+source_file="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.svg"
+dest_files=["res://.godot/imported/dialogue_responses_menu.svg-c2f1aeac68c19756dc5732e31dba2439.ctex"]
 
 [params]
 

@@ -3,27 +3,41 @@
 if global.given_blackcat_item == false
 	Black Cat: [[Meow...|Hi...|Hello...]]... I've been waiting for you... 
 	- Who even are you... and why?
-		Black Cat: My identity is private... meow!
-		Black Cat: You are the chosen one... you have to help save this... uh, world from total destruction.
-		Black Cat: I just need one thing from you... my fish! 
-		Black Cat: I lost my precious fish... and to go through you have to find it for me.
-		Black Cat: Head back, you can probably find it there! Go on.
-	=> END
-	- I found it!
-		Black Cat: Really? Let me see... meow...
-		- Here you go.
-if global.given_blackcat_item == true
+	- Go back. => END
+	Black Cat: My identity is private... meow!
+	Black Cat: You are the chosen one... you have to help save this... uh, world from total destruction.
+	- How do I do that? Help me!
+	Black Cat: Alright, I GUESS I can help you...
+	Black Cat: I just need one thing from you... my fish! 
+	Black Cat: I lost my precious fish! And to go through you have to find it for me.
+	Black Cat: Head back, you can probably find it there. Go on. => END
+	- I have it.
+	- Go back. => END
+if global.found_blackcat_item
+	Black Cat: Let me see... meow...
 	Black Cat: OH MY GOD... meow...
 	Black Cat: This is totally my fish... meow god...
 	Black Cat: Meowmeowmeow... I can't thank you enough.
+	- Can you help me get through now?
+	Black Cat: I mean... sure I guess.
+	Black Cat: I didn't really need the fish for you to go through, actually.
+	- ...
+	Black Cat: But thanks for the fish anyways!
+	Black Cat: There's ten levels ahead of you, each get significantly harder as you advance.
+	Black Cat: They say level ten is the hardest to get through... only one cat has made it through... meow.
+	- If one cat has gotten through, why didn't they save this world?
+	Black Cat: That cat... was me. Back when I was in my prime.
+	Black Cat: But I'm just TOO lazy to do it, so I came back and waited for someone else to do it.
+	Black Cat: And that someone... is you! Go on now, you probably dont have much time. Good luck!
+	=> END
 	set global.given_blackcat_item = true
-	=> END
-- I lied... I'm SO sorry...
-	=> END
-else: 
 	Black Cat: Thanks for your help! 
 	Black Cat: You can go through now, go save the world... meow...
 	=> END
-	
-=> END
+else: 
+	Black Cat: No... that's not it meow... liar.
+	Black Cat: Come back once you've gotten my fish! 
+    => END
+
+
 
