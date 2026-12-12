@@ -10,10 +10,14 @@ if global.given_blackcat_item == false
 	Black Cat: Alright, I GUESS I can help you...
 	Black Cat: I just need one thing from you... my fish! 
 	Black Cat: I lost my precious fish! And to go through you have to find it for me.
-	Black Cat: Head back, you can probably find it there. Go on. => END
-	- I have it.
+	Black Cat: Head back, you can probably find it there. Go on.
+	 => END
+	
+~ found_fish
+if global.found_blackcat_item == true
+	Black Cat: Have you found my fish yet?
+	- I think I found it... is this it?
 	- Go back. => END
-if global.found_blackcat_item
 	Black Cat: Let me see... meow...
 	Black Cat: OH MY GOD... meow...
 	Black Cat: This is totally my fish... meow god...

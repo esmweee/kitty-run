@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://b67pnd8kurfb4"]
+
+[node name="playb" type="Button" unique_id=1125791661]
+text = "Start"

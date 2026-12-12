@@ -1,0 +1,13 @@
+[gd_resource type="Theme" format=3 uid="uid://cf8bb7513jnoc"]
+
+[ext_resource type="FontFile" uid="uid://dybqq3oftilej" path="res://user_interface/fonts/Abaddon Light.ttf" id="1_vstci"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fjj7j"]
+bg_color = Color(0.78251326, 0.70356035, 0.9018096, 1)
+
+[resource]
+default_font = ExtResource("1_vstci")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_fjj7j")
+RichTextLabel/colors/default_color = Color(0.49113995, 0.3815136, 0.5545544, 1)
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 16

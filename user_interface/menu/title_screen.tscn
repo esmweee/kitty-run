@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://1ue34k1gus"]
+
+[ext_resource type="Theme" uid="uid://cf8bb7513jnoc" path="res://user_interface/menu/menutheme.tres" id="1_day8x"]
+[ext_resource type="PackedScene" uid="uid://b67pnd8kurfb4" path="res://user_interface/buttons/playb.tscn" id="1_oajrt"]
+
+[sub_resource type="Theme" id="Theme_1tawk"]
+
+[node name="title screen" type="Control" unique_id=1847588687]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_day8x")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=188625864]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1748374983]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = SubResource("Theme_1tawk")
+
+[node name="title" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=617975962]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/normal_font_size = 35
+text = "Kitty Run
+"
+fit_content = true
+autowrap_mode = 0
+
+[node name="playb" parent="PanelContainer/VBoxContainer" unique_id=1125791661 instance=ExtResource("1_oajrt")]
+layout_mode = 2
+
+[node name="optionsb" parent="PanelContainer/VBoxContainer" unique_id=2078236884 instance=ExtResource("1_oajrt")]
+layout_mode = 2
+text = "Options"
+
+[node name="quitb" parent="PanelContainer/VBoxContainer" unique_id=1766660977 instance=ExtResource("1_oajrt")]
+layout_mode = 2
+text = "Quit"

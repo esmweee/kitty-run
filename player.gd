@@ -6,6 +6,7 @@ const JUMP_VELOCITY = -350.0
 # variables
 var blackcat_in_range = false
 var in_fish_detect = false
+var found_blackcat_item = false
 
 @onready var animated_sprite = $AnimatedSprite2D #remember ts
 
@@ -46,6 +47,11 @@ func _physics_process(delta: float) -> void:
 	if blackcat_in_range == true:
 		if Input.is_action_just_pressed("interact"):
 			DialogueManager.show_example_dialogue_balloon(load("res://dialogues/intro_black_cat.dialogue"), "start")
+			return
+			
+	if found_blackcat_item == true:
+		if Input.is_action_just_pressed("interact"):
+			DialogueManager.show_example_dialogue_balloon(load("res://dialogues/intro_black_cat.dialogue"), "found_fish")
 			return
 			
 func _on_detection_area_body_entered(body):
